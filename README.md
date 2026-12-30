@@ -99,3 +99,7 @@ gcloud run deploy bridgespan-ai \
   --allow-unauthenticated \
   --min-instances 0
 ```
+
+---
+
+⭐ Star this repo if you found it useful! 🐛 Found a bug? [Report it here](https://github.com/RobinaMirbahar/bridgespan-ai/issues) · 🍌 Check out the new Nano Banana project: [embroidery-samurai-nano-banana-veo](https://github.com/RobinaMirbahar/embroidery-samurai-nano-banana-veo)
